@@ -6,6 +6,8 @@ import Driving from './components/Driving'
 import Navigating from './components/Navigating'
 import Unlock from './components/Unlock'
 import Conversion from './components/Conversion'
+import Testimonial from './components/Testimonial'
+import CtaBanner from './components/CtaBanner'
 
 function App() {
   return (
@@ -19,6 +21,8 @@ function App() {
         <Navigating />
         <Unlock />
         <Conversion />
+        <Testimonial />
+        <CtaBanner />
       </main>
     </>
   )

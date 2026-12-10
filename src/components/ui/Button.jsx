@@ -1,6 +1,8 @@
 const variants = {
     primary: 'bg-blue-600 text-white hover:bg-blue-700',
     outline: 'border-2 border-blue-600 text-blue-600 hover:bg-blue-50',
+    light: 'bg-white text-blue-700 hover:bg-blue-50',
+    ghost: 'border-2 border-white text-white hover:bg-white/10',
 }
 
 function Button({ href, variant = 'primary', className = '', children, ...props }) {
