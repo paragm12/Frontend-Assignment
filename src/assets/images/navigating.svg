@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" fill="none">
+  <rect x="20" y="20" width="520" height="380" rx="28" fill="#EFF6FF"/>
+  <path d="M70 90 L210 60 L350 90 L490 60 V330 L350 360 L210 330 L70 360 Z" fill="#fff" stroke="#BFDBFE" stroke-width="2"/>
+  <path d="M210 60 V330 M350 90 V360" stroke="#DBEAFE" stroke-width="2"/>
+  <path d="M110 300 C160 240 200 280 250 220 S340 170 400 130" stroke="#2563EB" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+  <circle cx="110" cy="300" r="12" fill="#2563EB"/>
+  <circle cx="110" cy="300" r="5" fill="#fff"/>
+  <path d="M370 120c0-17 13-30 30-30s30 13 30 30c0 23-30 54-30 54s-30-31-30-54z" fill="#F59E0B"/>
+  <circle cx="400" cy="120" r="10" fill="#fff"/>
+  <circle cx="440" cy="290" r="42" fill="#1E3A8A"/>
+  <circle cx="440" cy="290" r="32" fill="#fff"/>
+  <path d="M440 264 L450 290 L440 316 L430 290 Z" fill="#2563EB"/>
+  <path d="M440 264 L450 290 H430 Z" fill="#F59E0B"/>
+  <path d="M150 150 L180 126 L210 150 Z" fill="#1E40AF"/>
+  <rect x="158" y="148" width="44" height="34" rx="2" fill="#3B82F6"/>
+  <path d="M260 290 L284 270 L308 290 Z" fill="#1E40AF"/>
+  <rect x="266" y="288" width="36" height="28" rx="2" fill="#93C5FD"/>
+</svg>

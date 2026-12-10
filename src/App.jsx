@@ -3,6 +3,9 @@ import Hero from './components/Hero'
 import Services from './components/Services'
 import Expertise from './components/Expertise'
 import Driving from './components/Driving'
+import Navigating from './components/Navigating'
+import Unlock from './components/Unlock'
+import Conversion from './components/Conversion'
 
 function App() {
   return (
@@ -13,6 +16,9 @@ function App() {
         <Services />
         <Expertise />
         <Driving />
+        <Navigating />
+        <Unlock />
+        <Conversion />
       </main>
     </>
   )
