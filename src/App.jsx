@@ -8,6 +8,8 @@ import Unlock from './components/Unlock'
 import Conversion from './components/Conversion'
 import Testimonial from './components/Testimonial'
 import CtaBanner from './components/CtaBanner'
+import ContactForm from './components/ContactForm'
+import Footer from './components/Footer'
 
 function App() {
   return (
@@ -23,7 +25,9 @@ function App() {
         <Conversion />
         <Testimonial />
         <CtaBanner />
+        <ContactForm />
       </main>
+      <Footer />
     </>
   )
 }
