@@ -1,50 +1,45 @@
 import Button from './ui/Button'
 import heroImage from '../assets/images/hero.svg'
-
-const stats = [
-    { value: '10+', label: 'Awards & recognitions' },
-    { value: '8+', label: 'States across India' },
-]
+import heroBg from '../assets/images/hero-bg.svg'
 
 function Hero() {
     return (
-        <section id="home" aria-labelledby="hero-title" className="bg-gradient-to-b from-blue-50 to-white">
-            <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-14 sm:py-20 lg:grid-cols-2 lg:py-24">
-                <div className="text-center lg:text-left">
-                    <p className="inline-block rounded-full bg-blue-100 px-4 py-1 text-xs font-semibold uppercase tracking-wider text-blue-700 sm:text-sm">
-                        Real estate digital marketing
-                    </p>
-                    <h1 id="hero-title" className="mt-5 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
-                        Sell properties faster with <span className="text-blue-600">smarter marketing</span>
-                    </h1>
-                    <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-gray-600 sm:text-lg lg:mx-0">
-                        Osumare helps builders, brokers and developers reach serious buyers online, from targeted ads and SEO to
-                        social media and lead management.
-                    </p>
+        <section id="home" aria-labelledby="hero-title" className="relative overflow-hidden bg-white">
+            <div
+                className="absolute inset-x-0 top-0 h-[480px] bg-cover bg-bottom bg-no-repeat sm:h-[620px] lg:h-[830px]"
+                style={{ backgroundImage: `radial-gradient(circle at 85% 15%, #e6f0ff 0%, rgba(255, 255, 255, 0) 45%), url("${heroBg}")` }}
+                aria-hidden="true"
+            />
 
-                    <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
-                        <Button href="#contact">Get a free consultation</Button>
-                        <Button href="#services" variant="outline">Explore services</Button>
-                    </div>
+            <div className="relative mx-auto max-w-[1440px] px-4 pt-16 pb-16 text-center sm:px-8 sm:pt-24 lg:px-20 lg:pt-[183px] lg:pb-[140px]">
+                <h1
+                    id="hero-title"
+                    className="mx-auto max-w-[860px] font-heading text-[28px] font-medium leading-[1.4] text-ink sm:text-[40px] lg:text-5xl lg:leading-[72px]"
+                >
+                    Elevate <span className="font-bold text-brand">Real Estate Success</span> with{' '}
+                    <br className="hidden lg:block" />
+                    Osumare's Digital Expertise
+                </h1>
 
-                    <dl className="mt-10 mx-auto grid max-w-sm grid-cols-2 gap-4 border-t lg:mx-0 border-blue-100 pt-8">
-                        {stats.map((stat) => (
-                            <div key={stat.label} className="flex flex-col-reverse">
-                                <dt className="mt-1 text-xs text-gray-600 sm:text-sm">{stat.label}</dt>
-                                <dd className="text-2xl font-bold text-blue-600 sm:text-3xl">{stat.value}</dd>
-                            </div>
-                        ))}
-                    </dl>
-                </div>
+                <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-gray-700 sm:text-xl lg:text-2xl">
+                    Tailored Solutions for Thriving in the Digital Real Estate Landscape
+                </p>
+
+                <Button
+                    href="#contact"
+                    className="mt-8 w-full max-w-[405px] lg:h-[53px] lg:text-[22px] lg:font-bold"
+                >
+                    Get started
+                </Button>
 
                 <img
                     src={heroImage}
-                    alt="Residential buildings next to a rising sales chart"
-                    width="560"
-                    height="460"
+                    alt="A 'We Need Marketing' sign hanging in front of a house"
+                    width="800"
+                    height="525"
                     fetchPriority="high"
                     decoding="async"
-                    className="mx-auto w-full max-w-lg lg:max-w-none"
+                    className="mx-auto mt-12 w-full max-w-[800px] sm:mt-16 lg:mt-[94px]"
                 />
             </div>
         </section>
