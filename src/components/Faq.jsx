@@ -63,7 +63,7 @@ function Faq() {
                                         aria-controls={`faq-answer-${index}`}
                                         onClick={() => setOpenIndex(open ? -1 : index)}
                                         className={`flex min-h-[68px] w-full items-center justify-between gap-4 px-5 py-4 text-left font-heading text-base font-semibold transition-colors sm:px-[45px] lg:text-lg ${
-                                            open ? 'bg-brand text-white shadow-[0_6px_12px_rgba(10,124,255,0.25)]' : 'text-ink hover:bg-gray-50'
+                                            open ? 'bg-brand text-white shadow-[0_6px_12px_rgba(0,112,240,0.25)]' : 'text-ink hover:bg-gray-50'
                                         }`}
                                     >
                                         <span>

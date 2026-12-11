@@ -18,7 +18,7 @@ function validate(values) {
 }
 
 const inputClass =
-    'mt-[9px] block w-full rounded border bg-[#fafafa] px-3 text-base text-ink placeholder:text-gray-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30'
+    'mt-[9px] block w-full rounded border bg-[#fafafa] px-3 text-base text-ink placeholder:text-gray-500 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30'
 
 function Field({ id, label, error, className = '', children }) {
     return (
