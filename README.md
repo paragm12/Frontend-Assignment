@@ -2,6 +2,8 @@
 
 Responsive landing page for Osumare Marketing Solutions.
 
+**Live demo:** https://frontend-assignment-neon-xi.vercel.app/
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) 20.19+ or 22.12+

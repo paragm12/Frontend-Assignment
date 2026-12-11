@@ -48,7 +48,7 @@ const year = new Date().getFullYear()
 function Footer() {
     return (
         <footer className="bg-white px-4 pt-16 sm:px-8 lg:pt-[97px]">
-            <div className="mx-auto grid max-w-[1278px] gap-10 rounded-3xl bg-[linear-gradient(110deg,#f7faff_0%,#dceafd_100%)] px-6 py-10 sm:px-10 md:grid-cols-2 lg:grid-cols-[609px_311px_1fr] lg:gap-0 lg:pt-[55px] lg:pr-10 lg:pb-[104px] lg:pl-11">
+            <div className="mx-auto grid max-w-[1278px] gap-10 rounded-3xl bg-[linear-gradient(110deg,#f7faff_0%,#dceafd_100%)] px-6 py-10 sm:px-10 md:grid-cols-2 lg:grid-cols-[2fr_1fr_auto] xl:grid-cols-[609px_311px_1fr] lg:gap-0 lg:pt-[55px] lg:pr-10 lg:pb-[104px] lg:pl-11">
                 <div className="md:col-span-2 lg:col-span-1">
                     <a href="#home" className="inline-block">
                         <img src={logo} alt="Osumare - Converge, Collaborate & Change" width="121" height="66" loading="lazy" decoding="async" className="h-[66px] w-auto" />
