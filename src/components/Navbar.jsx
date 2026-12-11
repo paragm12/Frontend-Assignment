@@ -1,56 +1,26 @@
-import { useState } from 'react'
-
-const links = [
-    { label: 'Home', href: '#home' },
-    { label: 'Services', href: '#services' },
-    { label: 'About', href: '#about' },
-    { label: 'Contact', href: '#contact' },
-]
+import logo from '../assets/images/logo.svg'
 
 function Navbar() {
-    const [open, setOpen] = useState(false)
-
     return (
-        <header className="sticky top-0 z-50 bg-white shadow-sm">
-            <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-                <a href="#home" className="text-2xl font-bold text-blue-600">Osumare</a>
-
-                <nav aria-label="Main navigation">
-                    <ul className="hidden gap-8 md:flex">
-                        {links.map((link) => (
-                            <li key={link.href}>
-                                <a href={link.href} className="text-gray-700 hover:text-blue-600">{link.label}</a>
-                            </li>
-                        ))}
-                    </ul>
-                </nav>
-
-                <a href="#contact" className="hidden rounded-full bg-blue-600 px-5 py-2 text-white hover:bg-blue-700 md:inline-block">
-                    Contact us
+        <header className="sticky top-0 z-50 bg-white">
+            <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-4 sm:px-8 lg:h-[108px] lg:px-20">
+                <a href="#home">
+                    <img
+                        src={logo}
+                        alt="Osumare - Converge, Collaborate & Change"
+                        width="165"
+                        height="90"
+                        className="h-14 w-auto lg:h-[90px]"
+                    />
                 </a>
 
-                <button
-                    type="button"
-                    className="text-2xl md:hidden"
-                    aria-label={open ? 'Close menu' : 'Open menu'}
-                    aria-expanded={open}
-                    onClick={() => setOpen(!open)}
+                <a
+                    href="#contact"
+                    className="inline-flex h-10 items-center justify-center rounded-full border-[1.5px] border-gray-950 px-6 font-button text-sm font-semibold text-gray-950 transition-colors hover:bg-gray-950 hover:text-white sm:h-[43px] sm:w-[216px] sm:text-base"
                 >
-                    {open ? '✕' : '☰'}
-                </button>
+                    Contact us
+                </a>
             </div>
-
-            {open && (
-                <ul className="flex flex-col gap-4 px-4 pb-4 md:hidden">
-                    {links.map((link) => (
-                        <li key={link.href}>
-                            <a href={link.href} onClick={() => setOpen(false)} className="block text-gray-700">
-                                {link.label}
-                            </a>
-                        </li>
-                    ))}
-                </ul>
-            )}
         </header>
     )
 }
