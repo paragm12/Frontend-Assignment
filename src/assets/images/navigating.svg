@@ -1,18 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" fill="none">
-  <rect x="20" y="20" width="520" height="380" rx="28" fill="#EFF6FF"/>
-  <path d="M70 90 L210 60 L350 90 L490 60 V330 L350 360 L210 330 L70 360 Z" fill="#fff" stroke="#BFDBFE" stroke-width="2"/>
-  <path d="M210 60 V330 M350 90 V360" stroke="#DBEAFE" stroke-width="2"/>
-  <path d="M110 300 C160 240 200 280 250 220 S340 170 400 130" stroke="#2563EB" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
-  <circle cx="110" cy="300" r="12" fill="#2563EB"/>
-  <circle cx="110" cy="300" r="5" fill="#fff"/>
-  <path d="M370 120c0-17 13-30 30-30s30 13 30 30c0 23-30 54-30 54s-30-31-30-54z" fill="#F59E0B"/>
-  <circle cx="400" cy="120" r="10" fill="#fff"/>
-  <circle cx="440" cy="290" r="42" fill="#1E3A8A"/>
-  <circle cx="440" cy="290" r="32" fill="#fff"/>
-  <path d="M440 264 L450 290 L440 316 L430 290 Z" fill="#2563EB"/>
-  <path d="M440 264 L450 290 H430 Z" fill="#F59E0B"/>
-  <path d="M150 150 L180 126 L210 150 Z" fill="#1E40AF"/>
-  <rect x="158" y="148" width="44" height="34" rx="2" fill="#3B82F6"/>
-  <path d="M260 290 L284 270 L308 290 Z" fill="#1E40AF"/>
-  <rect x="266" y="288" width="36" height="28" rx="2" fill="#93C5FD"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 793 733" fill="none">
+  <rect width="793" height="733" rx="24" fill="#F7F7F8"/>
+
+  <!-- wall panels -->
+  <g stroke="#ECECEE" stroke-width="2">
+    <rect x="113" y="43" width="596" height="425" rx="6"/>
+    <path d="M390 43V468M113 255H390"/>
+  </g>
+
+  <!-- clock -->
+  <circle cx="396" cy="117" r="31" fill="#fff" stroke="#D9D9DD" stroke-width="4"/>
+  <path d="M396 98V117L409 124" stroke="#9A9AA2" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- notice board on the wall -->
+  <rect x="557" y="166" width="127" height="97" rx="4" fill="#E9E9EC"/>
+  <g fill="#fff">
+    <rect x="571" y="180" width="30" height="22" rx="2"/>
+    <rect x="611" y="180" width="22" height="30" rx="2"/>
+    <rect x="643" y="184" width="28" height="18" rx="2"/>
+    <rect x="575" y="214" width="26" height="34" rx="2"/>
+    <rect x="613" y="220" width="34" height="24" rx="2"/>
+  </g>
+
+  <!-- floor shadow -->
+  <ellipse cx="416" cy="590" rx="303" ry="14" fill="#ECECEE"/>
+
+  <!-- presentation board -->
+  <path d="M300 370V585M493 370V585" stroke="#7A7A82" stroke-width="12" stroke-linecap="round"/>
+  <path d="M280 585H320M473 585H513" stroke="#5E5E66" stroke-width="8" stroke-linecap="round"/>
+  <rect x="255" y="166" width="287" height="210" rx="4" fill="#6F6F78"/>
+  <rect x="265" y="176" width="267" height="190" fill="#6B93D6"/>
+  <g stroke="#9DBBEB" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M285 200c18-10 36 8 54-2"/>
+    <path d="M460 196c14 10 30-6 46 4"/>
+    <circle cx="300" cy="330" r="12"/>
+    <path d="M470 330l20-14 18 18"/>
+    <path d="M350 342h46M420 196h20"/>
+    <rect x="286" y="230" width="28" height="20" rx="3"/>
+    <path d="M496 250l14 8-14 8"/>
+  </g>
+  <g fill="#fff" stroke="#3F6FC0" stroke-width="2">
+    <path d="M292 266l30-12 10 24-30 12z"/>
+    <path d="M470 276l28-16 12 22-28 16z"/>
+  </g>
+  <text x="398" y="262" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">We Are</text>
+  <text x="398" y="304" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">Expert</text>
+
+  <!-- presenter -->
+  <path d="M575 588h34l4-10h-34zM624 588h34l2-10h-34z" fill="#2E2E34"/>
+  <path d="M584 400l-6 180h30l12-130 10 130h30l-8-180z" fill="#A9A9B1"/>
+  <path d="M586 268c4-12 16-18 34-18s30 6 34 18l10 140h-88z" fill="#B8B8BF"/>
+  <path d="M600 262l20 30 20-30 10 6-6 140h-48l-6-140z" fill="#3A3A40"/>
+  <path d="M606 300l14 10 14-10M606 324l14 10 14-10M606 348l14 10 14-10" stroke="#8C8C94" stroke-width="3" fill="none"/>
+  <path d="M612 250h16v14l-8 10-8-10z" fill="#F2C8A8"/>
+  <path d="M592 286l-36-62-12 6 32 70z" fill="#B8B8BF"/>
+  <circle cx="548" cy="222" r="8" fill="#F2C8A8"/>
+  <path d="M654 286l14 90-12 4-18-84z" fill="#B8B8BF"/>
+  <circle cx="662" cy="384" r="8" fill="#F2C8A8"/>
+  <ellipse cx="620" cy="226" rx="22" ry="25" fill="#F2C8A8"/>
+  <path d="M596 222c-4-28 12-42 28-42 18 0 30 12 26 32-8-10-20-12-30-10-10 2-18 8-24 20z" fill="#5AA3E6"/>
+  <path d="M604 228h12M624 228h12" stroke="#3A3A40" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- plant -->
+  <path d="M630 520h44l-6 68h-32z" fill="#6FA8EE"/>
+  <g fill="#8EC0F5">
+    <ellipse cx="640" cy="492" rx="14" ry="24" transform="rotate(-30 640 492)"/>
+    <ellipse cx="664" cy="488" rx="14" ry="26" transform="rotate(26 664 488)"/>
+    <ellipse cx="652" cy="478" rx="12" ry="28"/>
+    <ellipse cx="628" cy="508" rx="10" ry="18" transform="rotate(-60 628 508)"/>
+    <ellipse cx="676" cy="506" rx="10" ry="18" transform="rotate(60 676 506)"/>
+  </g>
 </svg>

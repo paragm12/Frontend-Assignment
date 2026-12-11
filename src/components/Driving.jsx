@@ -1,35 +1,45 @@
-import SectionHeading from './ui/SectionHeading'
-
-const results = [
-    { value: '3x', label: 'More site-visit bookings', text: 'Average uplift for clients within the first six months.' },
-    { value: '45%', label: 'Lower cost per lead', text: 'Smarter targeting removes wasted ad spend.' },
-    { value: '2M+', label: 'Monthly ad impressions', text: 'Reaching buyers across search, social and video.' },
-    { value: '92%', label: 'Client retention', text: 'Partners stay with us because the numbers keep improving.' },
-]
+import Button from './ui/Button'
+import drivingImage from '../assets/images/driving.svg'
 
 function Driving() {
     return (
-        <section aria-labelledby="driving-title" className="bg-blue-700 py-16 sm:py-20 lg:py-24">
-            <div className="mx-auto max-w-7xl px-4">
-                <SectionHeading
-                    id="driving-title"
-                    light
-                    eyebrow="Results that matter"
-                    title="Driving real growth for real estate brands"
-                    description="We measure success the way you do: in enquiries, site visits and closed deals."
-                />
+        <section aria-labelledby="driving-title" className="bg-white">
+            <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-8 lg:px-20 lg:pt-[152px] lg:pb-10">
+                <div className="text-center">
+                    <h2 id="driving-title" className="font-heading text-2xl font-bold text-ink sm:text-[28px] lg:text-[32px] lg:leading-10">
+                        Driving Property Inquiries to Conversions
+                    </h2>
+                    <p className="mt-3 text-base text-gray-700 sm:text-xl lg:mt-[26px] lg:text-2xl">
+                        Streamlined Strategies for Real Estate Success
+                    </p>
+                </div>
 
-                <dl className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                    {results.map((result) => (
-                        <div key={result.label} className="flex flex-col-reverse rounded-2xl bg-white/10 p-6 text-center ring-1 ring-white/20">
-                            <dt className="mt-2">
-                                <span className="block text-base font-semibold text-white">{result.label}</span>
-                                <span className="mt-2 block text-sm text-blue-100">{result.text}</span>
-                            </dt>
-                            <dd className="text-4xl font-bold text-white lg:text-5xl">{result.value}</dd>
-                        </div>
-                    ))}
-                </dl>
+                <div className="mt-10 grid items-center gap-10 lg:mt-[68px] lg:grid-cols-[493px_1fr] lg:gap-[100px]">
+                    <img
+                        src={drivingImage}
+                        alt="A house seen through a large magnifying glass"
+                        width="444"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                        className="mx-auto w-full max-w-[444px] lg:mr-0"
+                    />
+
+                    <div className="max-w-[682px]">
+                        <h3 className="font-heading text-xl font-bold leading-snug text-ink sm:text-2xl lg:text-[32px] lg:leading-[48px]">
+                            Optimized Path to Property Purchase
+                        </h3>
+                        <p className="mt-3 text-base leading-relaxed text-gray-700 sm:text-lg lg:text-2xl lg:leading-9">
+                            In the dynamic realm of real estate, the journey from a property inquiry to a successful
+                            conversion demands a well-crafted approach. At Osumare, we specialize in guiding potential
+                            buyers through this journey seamlessly, maximizing inquiries-turned-conversions with expert
+                            strategies.
+                        </p>
+                        <Button href="#contact" className="mt-8 w-full sm:w-[232px] lg:h-14">
+                            Get started
+                        </Button>
+                    </div>
+                </div>
             </div>
         </section>
     )

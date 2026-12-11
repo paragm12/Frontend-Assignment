@@ -19,9 +19,9 @@ function App() {
         <Hero />
         <Unlock />
         <Services />
-        <Expertise />
-        <Driving />
         <Navigating />
+        <Driving />
+        <Expertise />
         <Conversion />
         <Testimonial />
         <CtaBanner />
