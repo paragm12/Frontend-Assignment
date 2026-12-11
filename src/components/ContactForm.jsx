@@ -1,36 +1,34 @@
 import { useState } from 'react'
-import SectionHeading from './ui/SectionHeading'
 
-const initialValues = { name: '', email: '', phone: '', service: '', message: '' }
+const initialValues = { name: '', phone: '', email: '', message: '' }
 
 function validate(values) {
     const errors = {}
     if (!values.name.trim()) errors.name = 'Please enter your name.'
+    if (values.phone && !/^[+\d][\d\s-]{7,14}$/.test(values.phone)) {
+        errors.phone = 'Please enter a valid phone number.'
+    }
     if (!values.email.trim()) {
         errors.email = 'Please enter your email address.'
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) {
         errors.email = 'Please enter a valid email address.'
     }
-    if (values.phone && !/^[+\d][\d\s-]{7,14}$/.test(values.phone)) {
-        errors.phone = 'Please enter a valid phone number.'
-    }
-    if (!values.message.trim()) errors.message = 'Please tell us a little about your project.'
+    if (!values.message.trim()) errors.message = 'Please enter a message.'
     return errors
 }
 
 const inputClass =
-    'mt-2 block w-full rounded-lg border bg-white px-4 py-3 text-gray-900 placeholder:text-gray-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/30'
+    'mt-[9px] block w-full rounded border bg-[#fafafa] px-3 text-base text-ink placeholder:text-gray-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30'
 
-function Field({ id, label, required, error, children }) {
+function Field({ id, label, error, className = '', children }) {
     return (
-        <div>
-            <label htmlFor={id} className="block text-sm font-medium text-gray-800">
+        <div className={className}>
+            <label htmlFor={id} className="block font-heading text-base font-semibold text-ink">
                 {label}
-                {required && <span className="text-red-600" aria-hidden="true"> *</span>}
             </label>
             {children}
             {error && (
-                <p id={`${id}-error`} className="mt-1 text-sm text-red-600">
+                <p id={`${id}-error`} className="mt-1 text-sm text-red-700">
                     {error}
                 </p>
             )}
@@ -72,82 +70,98 @@ function ContactForm() {
         onChange: handleChange,
         'aria-invalid': errors[name] ? true : undefined,
         'aria-describedby': errors[name] ? `contact-${name}-error` : undefined,
-        className: `${inputClass} ${errors[name] ? 'border-red-500' : 'border-gray-300'}`,
     })
 
+    const borderClass = (name) => (errors[name] ? 'border-red-600' : 'border-gray-200')
+
     return (
-        <section id="contact" aria-labelledby="contact-title" className="bg-gray-50 py-16 sm:py-20 lg:py-24">
-            <div className="mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-5">
-                <div className="lg:col-span-2">
-                    <SectionHeading
-                        id="contact-title"
-                        align="left"
-                        eyebrow="Contact us"
-                        title="Let's talk about your next project"
-                        description="Share a few details and our team will get back to you within one business day."
-                    />
+        <section id="contact" aria-labelledby="contact-title" className="bg-white lg:pt-[158px]">
+            <div className="relative overflow-hidden">
+                {/* soft blue and pink glows behind the form */}
+                <div
+                    className="pointer-events-none absolute top-1/4 -left-64 h-[560px] w-[640px] rounded-full bg-[radial-gradient(closest-side,#d3e5ff,rgba(255,255,255,0))] lg:-left-40"
+                    aria-hidden="true"
+                />
+                <div
+                    className="pointer-events-none absolute -top-20 -right-64 h-[560px] w-[640px] rounded-full bg-[radial-gradient(closest-side,#ffe7e2,rgba(255,255,255,0))] lg:-right-40"
+                    aria-hidden="true"
+                />
 
-                    <address className="mt-8 space-y-4 not-italic text-gray-700">
-                        <p>
-                            <span className="block text-sm font-semibold text-gray-900">Email</span>
-                            <a href="mailto:hello@osumare.in" className="text-blue-700 hover:underline">hello@osumare.in</a>
+                <div className="relative mx-auto max-w-[1440px] px-4 py-16 sm:px-8 lg:px-20 lg:pt-[147px] lg:pb-[142px]">
+                    <div className="text-center">
+                        <h2 id="contact-title" className="font-heading text-2xl font-bold text-ink sm:text-[28px] lg:text-[32px] lg:leading-10">
+                            Connect with Our Digital Marketing Experts
+                        </h2>
+                        <p className="mx-auto mt-3 max-w-[720px] text-base leading-relaxed text-gray-700 sm:text-xl lg:mt-[21px] lg:text-2xl lg:leading-9">
+                            Reach Out for Tailored Strategies and Results-Driven Solutions. Let's Elevate Your Online
+                            Presence Together
                         </p>
-                        <p>
-                            <span className="block text-sm font-semibold text-gray-900">Phone</span>
-                            <a href="tel:+918459876226" className="block text-blue-700 hover:underline">+91 84598 76226</a>
-                            <a href="tel:+919890400646" className="block text-blue-700 hover:underline">+91 98904 00646</a>
-                        </p>
-                        <p>
-                            <span className="block text-sm font-semibold text-gray-900">Office</span>
-                            Osumare Building, Survey No. 43, Pathare Thube Nagar, Nagar Road, Kharadi, Pune, Maharashtra 411014
-                        </p>
-                    </address>
-                </div>
-
-                <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-gray-100 sm:p-8 lg:col-span-3">
-                    <div aria-live="polite">
-                        {submitted && (
-                            <p className="mb-6 rounded-lg bg-green-50 px-4 py-3 text-sm font-medium text-green-800">
-                                Thank you! Your message has been received. We will contact you shortly.
-                            </p>
-                        )}
                     </div>
 
-                    <form noValidate onSubmit={handleSubmit} className="grid gap-6 sm:grid-cols-2">
-                        <Field id="contact-name" label="Full name" required error={errors.name}>
-                            <input type="text" autoComplete="name" placeholder="Your name" required {...fieldProps('name')} />
-                        </Field>
-                        <Field id="contact-email" label="Email" required error={errors.email}>
-                            <input type="email" autoComplete="email" placeholder="you@company.com" required {...fieldProps('email')} />
-                        </Field>
-                        <Field id="contact-phone" label="Phone" error={errors.phone}>
-                            <input type="tel" autoComplete="tel" placeholder="+91 98765 43210" {...fieldProps('phone')} />
-                        </Field>
-                        <Field id="contact-service" label="Service interested in">
-                            <select {...fieldProps('service')}>
-                                <option value="">Select a service</option>
-                                <option>Search Engine Optimization</option>
-                                <option>Pay-Per-Click Ads</option>
-                                <option>Social Media Marketing</option>
-                                <option>Website Development</option>
-                                <option>Content &amp; Branding</option>
-                                <option>Lead Management</option>
-                            </select>
-                        </Field>
-                        <div className="sm:col-span-2">
-                            <Field id="contact-message" label="Message" required error={errors.message}>
-                                <textarea rows="5" placeholder="Tell us about your project" required {...fieldProps('message')} />
-                            </Field>
+                    <div className="mx-auto mt-10 max-w-[901px] rounded-xl bg-white p-5 shadow-[0_4px_30px_rgba(0,0,0,0.08)] sm:p-8 lg:mt-[57px] lg:px-[55px] lg:pt-[31px] lg:pb-8">
+                        <div aria-live="polite">
+                            {submitted && (
+                                <p className="mb-6 rounded bg-green-50 px-4 py-3 text-sm font-medium text-green-800">
+                                    Thank you! Your message has been received. We will contact you shortly.
+                                </p>
+                            )}
                         </div>
-                        <div className="sm:col-span-2">
-                            <button
-                                type="submit"
-                                className="w-full rounded-full bg-blue-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-700 sm:w-auto"
-                            >
-                                Send message
-                            </button>
-                        </div>
-                    </form>
+
+                        <form noValidate onSubmit={handleSubmit}>
+                            <div className="grid gap-5 md:grid-cols-2 md:gap-x-[31px]">
+                                <div className="space-y-5 lg:space-y-[21px]">
+                                    <Field id="contact-name" label="Name" error={errors.name}>
+                                        <input
+                                            type="text"
+                                            autoComplete="name"
+                                            placeholder="Enter your name"
+                                            required
+                                            {...fieldProps('name')}
+                                            className={`${inputClass} h-[43px] ${borderClass('name')}`}
+                                        />
+                                    </Field>
+                                    <Field id="contact-phone" label="Phone" error={errors.phone}>
+                                        <input
+                                            type="tel"
+                                            autoComplete="tel"
+                                            placeholder="Enter your Number"
+                                            {...fieldProps('phone')}
+                                            className={`${inputClass} h-[43px] ${borderClass('phone')}`}
+                                        />
+                                    </Field>
+                                    <Field id="contact-email" label="Email" error={errors.email}>
+                                        <input
+                                            type="email"
+                                            autoComplete="email"
+                                            placeholder="Enter your email"
+                                            required
+                                            {...fieldProps('email')}
+                                            className={`${inputClass} h-[43px] ${borderClass('email')}`}
+                                        />
+                                    </Field>
+                                </div>
+
+                                <Field id="contact-message" label="Message" error={errors.message} className="flex flex-col">
+                                    <textarea
+                                        rows="6"
+                                        placeholder="Enter your Message."
+                                        required
+                                        {...fieldProps('message')}
+                                        className={`${inputClass} min-h-[150px] flex-1 resize-y py-2 ${borderClass('message')}`}
+                                    />
+                                </Field>
+                            </div>
+
+                            <div className="mt-8 text-center lg:mt-9">
+                                <button
+                                    type="submit"
+                                    className="inline-flex h-[54px] w-full max-w-[406px] items-center justify-center rounded-full bg-brand font-heading text-lg font-bold text-white transition-colors hover:bg-brand-dark lg:text-2xl"
+                                >
+                                    Get started
+                                </button>
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
         </section>
