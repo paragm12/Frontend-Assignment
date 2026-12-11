@@ -1,11 +1,11 @@
 function FeatureCard({ icon, title, children }) {
     return (
-        <article className="h-full rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition-shadow hover:shadow-md">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600" aria-hidden="true">
+        <article className="h-full rounded-md bg-white px-[15px] pt-8 pb-6 text-center shadow-[0_2px_12px_rgba(0,0,0,0.04)] lg:min-h-[238px]">
+            <div className="mx-auto flex h-[50px] w-[50px] items-center justify-center rounded-full bg-[#f1f6ff] text-brand" aria-hidden="true">
                 {icon}
             </div>
-            <h3 className="mt-5 text-lg font-semibold text-gray-900">{title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-gray-600 sm:text-base">{children}</p>
+            <h3 className="mt-[10px] font-heading text-lg font-bold text-ink">{title}</h3>
+            <p className="mt-3 text-sm leading-5 text-gray-700">{children}</p>
         </article>
     )
 }
