@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 598 462" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A3A9B8"/>
+      <stop offset="1" stop-color="#7C8093"/>
+    </linearGradient>
+  </defs>
+  <rect width="598" height="462" fill="url(#bg)"/>
+
+  <!-- jacket and shirt -->
+  <path d="M120 462c6-80 40-124 108-140l70 20 70-20c68 16 102 60 108 140z" fill="#1C1C20"/>
+  <path d="M262 330l36 12 36-12 10 132h-92z" fill="#0F0F12"/>
+  <path d="M228 322l50 60-20 80h-40l-20-100zM368 322l-50 60 20 80h40l20-100z" fill="#2A2A30"/>
+  <rect x="356" y="392" width="30" height="8" rx="2" fill="#3A3A42" transform="rotate(-10 371 396)"/>
+
+  <!-- neck and head -->
+  <path d="M270 270h56v62l-28 12-28-12z" fill="#B27C5E"/>
+  <ellipse cx="298" cy="204" rx="64" ry="78" fill="#C38B6B"/>
+  <path d="M232 196c-6-62 24-104 70-104 46 0 76 36 68 100-6-26-20-42-38-48-22 10-56 12-82 4-10 12-16 28-18 48z" fill="#141416"/>
+  <path d="M244 236c10 30 30 46 54 46s44-16 54-46c-8 34-26 52-54 52s-46-18-54-52z" fill="#2A1E1A"/>
+
+  <!-- glasses -->
+  <g stroke="#2A2A30" stroke-width="4">
+    <rect x="248" y="186" width="44" height="32" rx="12"/>
+    <rect x="306" y="186" width="44" height="32" rx="12"/>
+    <path d="M292 198h14M248 196l-14-4M350 196l14-4"/>
+  </g>
+  <path d="M282 252c10 6 22 6 32 0" stroke="#7A4A36" stroke-width="3" stroke-linecap="round"/>
+</svg>

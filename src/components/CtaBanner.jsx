@@ -2,18 +2,28 @@ import Button from './ui/Button'
 
 function CtaBanner() {
     return (
-        <section aria-labelledby="cta-title" className="px-4 py-16 sm:py-20">
-            <div className="mx-auto max-w-6xl rounded-3xl bg-gradient-to-r from-blue-700 to-blue-500 px-6 py-12 text-center shadow-lg sm:px-12 sm:py-16">
-                <h2 id="cta-title" className="text-2xl font-bold text-white sm:text-3xl lg:text-4xl">
-                    Ready to fill your sales pipeline?
+        <section aria-labelledby="cta-title" className="relative overflow-hidden bg-white">
+            {/* soft blue and pink glows behind the text */}
+            <div
+                className="pointer-events-none absolute top-1/2 -left-64 h-[560px] w-[640px] -translate-y-1/4 rounded-full bg-[radial-gradient(closest-side,#d3e5ff,rgba(255,255,255,0))] lg:-left-40"
+                aria-hidden="true"
+            />
+            <div
+                className="pointer-events-none absolute top-1/4 -right-64 h-[560px] w-[640px] rounded-full bg-[radial-gradient(closest-side,#ffe1dc,rgba(255,255,255,0))] lg:-right-40"
+                aria-hidden="true"
+            />
+
+            <div className="relative mx-auto max-w-[1440px] px-4 py-16 text-center sm:px-8 lg:px-20 lg:pt-[179px] lg:pb-32">
+                <h2 id="cta-title" className="font-heading text-2xl font-bold text-ink sm:text-[28px] lg:text-[32px] lg:leading-10">
+                    Your Peace of Mind
                 </h2>
-                <p className="mx-auto mt-4 max-w-2xl text-base text-blue-50 sm:text-lg">
-                    Book a free 30-minute strategy call and get a custom marketing plan for your next project.
+                <p className="mx-auto mt-4 max-w-[780px] text-base leading-relaxed text-gray-700 sm:text-xl lg:mt-[22px] lg:text-2xl lg:leading-9">
+                    Through our conversion-focused strategies, we ensure that property seekers are not just visitors,
+                    but engaged prospects ready to make their next move in the real estate market
                 </p>
-                <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
-                    <Button href="#contact" variant="light">Book a free call</Button>
-                    <Button href="tel:+918459876226" variant="ghost">Call us now</Button>
-                </div>
+                <Button href="#contact" className="mt-8 w-full sm:w-[232px] lg:mt-[43px] lg:h-14">
+                    Get started
+                </Button>
             </div>
         </section>
     )
