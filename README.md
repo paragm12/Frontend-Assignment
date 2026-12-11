@@ -11,8 +11,8 @@ Responsive landing page for Osumare Marketing Solutions.
 
 ```bash
 # 1. Clone the repository
-git clone <repository-url>
-cd osumare-landing-page
+git clone https://github.com/paragm12/Frontend-Assignment.git
+cd Frontend-Assignment
 
 # 2. Install dependencies
 npm install
