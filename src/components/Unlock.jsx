@@ -1,42 +1,41 @@
 import Button from './ui/Button'
-import ImageTextSection from './ui/ImageTextSection'
-import SectionHeading from './ui/SectionHeading'
 import unlockImage from '../assets/images/unlock.svg'
-
-const benefits = [
-    { title: 'Wider reach', text: 'Get in front of NRI and out-of-city buyers, not just walk-ins.' },
-    { title: 'Better leads', text: 'Pre-qualified enquiries with budget and timeline captured upfront.' },
-    { title: 'Stronger brand', text: 'A consistent, premium presence across every platform.' },
-    { title: 'Clear ROI', text: 'Live dashboards tie every campaign to bookings.' },
-]
 
 function Unlock() {
     return (
-        <ImageTextSection
-            labelledBy="unlock-title"
-            image={unlockImage}
-            imageAlt="A key next to an open door with light shining through"
-            className="bg-gray-50"
-        >
-            <SectionHeading
-                id="unlock-title"
-                align="left"
-                eyebrow="Why go digital"
-                title="Unlock the full potential of your properties"
-                description="Most buyers start their home search online. Be the first project they discover and the one they remember."
-            />
+        <section aria-labelledby="unlock-title" className="bg-white">
+            <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-8 lg:px-20 lg:pt-[100px] lg:pb-[238px]">
+                <h2 id="unlock-title" className="text-center font-heading text-2xl font-bold text-ink sm:text-[28px] lg:text-[32px]">
+                    Real Estate-Focused Digital Mastery
+                </h2>
 
-            <ul className="mt-8 grid gap-6 sm:grid-cols-2">
-                {benefits.map((benefit) => (
-                    <li key={benefit.title} className="border-l-4 border-blue-600 pl-4">
-                        <h3 className="font-semibold text-gray-900">{benefit.title}</h3>
-                        <p className="mt-1 text-sm text-gray-600">{benefit.text}</p>
-                    </li>
-                ))}
-            </ul>
+                <div className="mt-10 grid items-center gap-10 lg:mt-[68px] lg:grid-cols-[507px_1fr]">
+                    <img
+                        src={unlockImage}
+                        alt="A person pushing a large rising arrow upwards"
+                        width="507"
+                        height="347"
+                        loading="lazy"
+                        decoding="async"
+                        className="mx-auto w-full max-w-[507px]"
+                    />
 
-            <Button href="#contact" className="mt-8">Start growing today</Button>
-        </ImageTextSection>
+                    <div className="max-w-[688px]">
+                        <h3 className="font-heading text-xl font-bold leading-snug text-ink sm:text-2xl lg:text-[32px] lg:leading-[48px]">
+                            Unlock the Potential of Digital Real Estate Excellence
+                        </h3>
+                        <p className="mt-3 text-base leading-relaxed text-gray-700 sm:text-lg lg:text-2xl lg:leading-[35px]">
+                            At Osumare, we understand that the real estate landscape demands a digital presence that aligns
+                            with the intricacies of property marketing. Our range of specialized services is meticulously
+                            designed to catapult your brand's success in the ever-evolving digital property market.
+                        </p>
+                        <Button href="#contact" className="mt-8 w-full sm:w-[232px] lg:mt-10 lg:h-14">
+                            Get started
+                        </Button>
+                    </div>
+                </div>
+            </div>
+        </section>
     )
 }
 

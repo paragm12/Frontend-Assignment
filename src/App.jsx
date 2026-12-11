@@ -17,11 +17,11 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <Unlock />
         <Services />
         <Expertise />
         <Driving />
         <Navigating />
-        <Unlock />
         <Conversion />
         <Testimonial />
         <CtaBanner />
