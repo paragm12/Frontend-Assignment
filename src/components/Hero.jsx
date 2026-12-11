@@ -2,9 +2,8 @@ import Button from './ui/Button'
 import heroImage from '../assets/images/hero.svg'
 
 const stats = [
-    { value: '250+', label: 'Real estate clients' },
-    { value: '10k+', label: 'Qualified leads' },
-    { value: '8+', label: 'Years of experience' },
+    { value: '10+', label: 'Awards & recognitions' },
+    { value: '8+', label: 'States across India' },
 ]
 
 function Hero() {
@@ -28,7 +27,7 @@ function Hero() {
                         <Button href="#services" variant="outline">Explore services</Button>
                     </div>
 
-                    <dl className="mt-10 grid grid-cols-3 gap-4 border-t border-blue-100 pt-8">
+                    <dl className="mt-10 mx-auto grid max-w-sm grid-cols-2 gap-4 border-t lg:mx-0 border-blue-100 pt-8">
                         {stats.map((stat) => (
                             <div key={stat.label} className="flex flex-col-reverse">
                                 <dt className="mt-1 text-xs text-gray-600 sm:text-sm">{stat.label}</dt>

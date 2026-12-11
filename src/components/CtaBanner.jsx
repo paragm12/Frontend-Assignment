@@ -12,7 +12,7 @@ function CtaBanner() {
                 </p>
                 <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
                     <Button href="#contact" variant="light">Book a free call</Button>
-                    <Button href="tel:+910000000000" variant="ghost">Call us now</Button>
+                    <Button href="tel:+918459876226" variant="ghost">Call us now</Button>
                 </div>
             </div>
         </section>

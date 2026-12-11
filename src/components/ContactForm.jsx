@@ -90,15 +90,16 @@ function ContactForm() {
                     <address className="mt-8 space-y-4 not-italic text-gray-700">
                         <p>
                             <span className="block text-sm font-semibold text-gray-900">Email</span>
-                            <a href="mailto:info@osumare.in" className="text-blue-700 hover:underline">info@osumare.in</a>
+                            <a href="mailto:hello@osumare.in" className="text-blue-700 hover:underline">hello@osumare.in</a>
                         </p>
                         <p>
                             <span className="block text-sm font-semibold text-gray-900">Phone</span>
-                            <a href="tel:+910000000000" className="text-blue-700 hover:underline">+91 00000 00000</a>
+                            <a href="tel:+918459876226" className="block text-blue-700 hover:underline">+91 84598 76226</a>
+                            <a href="tel:+919890400646" className="block text-blue-700 hover:underline">+91 98904 00646</a>
                         </p>
                         <p>
                             <span className="block text-sm font-semibold text-gray-900">Office</span>
-                            Pune, Maharashtra, India
+                            Osumare Building, Survey No. 43, Pathare Thube Nagar, Nagar Road, Kharadi, Pune, Maharashtra 411014
                         </p>
                     </address>
                 </div>

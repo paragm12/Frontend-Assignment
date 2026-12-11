@@ -22,17 +22,17 @@ const columns = [
 const socials = [
     {
         label: 'Facebook',
-        href: 'https://www.facebook.com/',
+        href: 'https://www.facebook.com/Osumare.Solutions',
         path: 'M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z',
     },
     {
         label: 'Instagram',
-        href: 'https://www.instagram.com/',
+        href: 'https://www.instagram.com/osumaremarketing/',
         path: 'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm5.5-1.5h.01',
     },
     {
         label: 'LinkedIn',
-        href: 'https://www.linkedin.com/',
+        href: 'https://www.linkedin.com/company/osumare/',
         path: 'M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm6 6h4v2c.6-1.2 2-2.2 4-2.2 3 0 4 2 4 5.2V21h-4v-6c0-1.5-.5-2.5-2-2.5S16 13.5 16 15v6h-4z',
     },
 ]
