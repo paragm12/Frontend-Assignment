@@ -21,8 +21,8 @@ function App() {
         <Services />
         <Navigating />
         <Driving />
-        <Expertise />
         <Conversion />
+        <Expertise />
         <Testimonial />
         <CtaBanner />
         <ContactForm />

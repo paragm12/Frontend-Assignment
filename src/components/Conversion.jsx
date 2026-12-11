@@ -1,37 +1,41 @@
-import SectionHeading from './ui/SectionHeading'
+import IconFeatureList from './ui/IconFeatureList'
+import ctaIcon from '../assets/images/icons/cta.svg'
+import landingPageIcon from '../assets/images/icons/landing-page.svg'
+import socialProofIcon from '../assets/images/icons/social-proof.svg'
+import mobileIcon from '../assets/images/icons/mobile.svg'
 
-const funnel = [
-    { stage: 'Attract', text: 'Targeted ads and SEO bring the right audience to your project page.', width: 'lg:w-full', bg: 'bg-blue-600' },
-    { stage: 'Engage', text: 'Virtual tours, brochures and WhatsApp chat keep prospects interested.', width: 'lg:w-11/12', bg: 'bg-blue-700' },
-    { stage: 'Convert', text: 'Instant follow-ups and site-visit scheduling turn interest into appointments.', width: 'lg:w-10/12', bg: 'bg-blue-800' },
-    { stage: 'Close', text: 'Nurture sequences and retargeting help your sales team close the deal.', width: 'lg:w-9/12', bg: 'bg-blue-900' },
+const items = [
+    {
+        title: 'Call-to-Action Optimization',
+        text: 'Our carefully crafted CTAs guide potential buyers through the property journey, enhancing engagement and conversion rates.',
+        icon: ctaIcon,
+    },
+    {
+        title: 'Landing Page Efficiency',
+        text: 'Tailored landing pages are designed for maximum property lead conversion. They provide seamless user experiences and clear pathways for inquiry submission.',
+        icon: landingPageIcon,
+    },
+    {
+        title: 'Social Proof Utilization',
+        text: 'Leverage the power of testimonials and success stories from satisfied buyers to build trust and credibility, encouraging hesitant prospects to take action',
+        icon: socialProofIcon,
+    },
+    {
+        title: 'Mobile-Friendly Experience',
+        text: 'With a responsive design approach, our strategies ensure a seamless browsing experience across all devices. This responsiveness enhances engagement and conversions by accommodating the preferences of on-the-go property seekers.',
+        icon: mobileIcon,
+    },
 ]
 
 function Conversion() {
     return (
-        <section aria-labelledby="conversion-title" className="py-16 sm:py-20 lg:py-24">
-            <div className="mx-auto max-w-7xl px-4">
-                <SectionHeading
-                    id="conversion-title"
-                    eyebrow="Conversion funnel"
-                    title="From first click to signed agreement"
-                    description="Traffic alone does not sell homes. Our funnel is built to move every lead closer to a booking."
-                />
+        <section aria-labelledby="conversion-title" className="bg-white">
+            <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-8 lg:px-20 lg:pt-8 lg:pb-[154px]">
+                <h2 id="conversion-title" className="text-center font-heading text-2xl font-bold text-ink sm:text-[28px] lg:text-[32px] lg:leading-10">
+                    Driving Property Inquiries to Conversions
+                </h2>
 
-                <ol className="mx-auto mt-12 flex max-w-4xl flex-col items-center gap-4">
-                    {funnel.map((step, index) => (
-                        <li
-                            key={step.stage}
-                            className={`w-full rounded-2xl p-5 text-white shadow-sm sm:flex sm:items-center sm:gap-6 sm:p-6 ${step.width} ${step.bg}`}
-                        >
-                            <h3 className="text-lg font-bold sm:w-32 sm:shrink-0 sm:text-xl">
-                                <span className="mr-2 text-blue-200">0{index + 1}</span>
-                                {step.stage}
-                            </h3>
-                            <p className="mt-2 text-sm text-blue-50 sm:mt-0 sm:text-base">{step.text}</p>
-                        </li>
-                    ))}
-                </ol>
+                <IconFeatureList items={items} className="lg:gap-y-24" />
             </div>
         </section>
     )

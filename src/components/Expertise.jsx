@@ -1,46 +1,43 @@
-import Button from './ui/Button'
-import ImageTextSection from './ui/ImageTextSection'
-import SectionHeading from './ui/SectionHeading'
-import expertiseImage from '../assets/images/expertise.svg'
+import IconFeatureList from './ui/IconFeatureList'
+import effectiveCtaIcon from '../assets/images/icons/effective-cta.svg'
+import landingResultsIcon from '../assets/images/icons/landing-results.svg'
+import trustIcon from '../assets/images/icons/trust.svg'
+import medalIcon from '../assets/images/icons/medal.svg'
 
-const points = [
-    'Dedicated team that understands property buyers and the sales cycle',
-    'Data-driven campaigns with transparent weekly reporting',
-    'Creative that showcases locations, amenities and floor plans',
-    'Proven results for residential, commercial and plotted projects',
+const items = [
+    {
+        title: 'Effective CTAs',
+        text: 'See how our strategic CTAs drove a significant increase in property inquiries and accelerated sales for a real estate agency.',
+        icon: effectiveCtaIcon,
+    },
+    {
+        title: 'Conversion-Optimized Landing Pages',
+        text: 'Explore a case study where our landing page optimization increased property lead conversion rates by 30%',
+        icon: landingResultsIcon,
+    },
+    {
+        title: 'Trust Building with Social Proof',
+        text: 'Discover how leveraging client testimonials boosted buyer confidence, leading to higher conversion rates for a property development project',
+        icon: trustIcon,
+    },
+    {
+        title: 'Mobile-First Success:',
+        text: 'Learn how our mobile-responsive design approach resulted in a 25% increase in inquiries from mobile users for a real estate agency.',
+        icon: medalIcon,
+    },
 ]
 
 function Expertise() {
     return (
-        <ImageTextSection
-            id="about"
-            labelledBy="expertise-title"
-            image={expertiseImage}
-            imageAlt="A property website and a mobile listing page"
-            className="bg-gray-50"
-        >
-            <SectionHeading
-                id="expertise-title"
-                align="left"
-                eyebrow="About us"
-                title="Our expertise in real estate marketing"
-                description="We combine marketing know-how with deep real estate experience to help you attract the right buyers at the right time."
-            />
+        <section id="about" aria-labelledby="expertise-title" className="bg-white">
+            <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-8 lg:px-20 lg:pt-2 lg:pb-5">
+                <h2 id="expertise-title" className="text-center font-heading text-2xl font-bold text-ink sm:text-[28px] lg:text-[32px] lg:leading-10">
+                    Our Expertise in Action
+                </h2>
 
-            <ul className="mt-8 space-y-4">
-                {points.map((point) => (
-                    <li key={point} className="flex gap-3 text-gray-700">
-                        <svg className="mt-0.5 h-6 w-6 shrink-0 text-blue-600" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.15" />
-                            <path d="M8 12.5l2.5 2.5L16 9.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                        <span>{point}</span>
-                    </li>
-                ))}
-            </ul>
-
-            <Button href="#contact" className="mt-8">Work with us</Button>
-        </ImageTextSection>
+                <IconFeatureList items={items} className="lg:gap-y-[138px]" />
+            </div>
+        </section>
     )
 }
 
